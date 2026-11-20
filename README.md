@@ -14,7 +14,7 @@ npm run build && npm start
 
 ## Edit the content
 
-Everything the page says lives in **`src/data/site.ts`** — name, roles, skills, experience, education, projects, contact details, social links. It was taken from <https://portfolio.errorop.com/>; change it there and the page follows.
+Everything the page says lives in **`src/data/site.ts`** — name, roles, skills, experience, education, contact details, social links. It was taken from <https://portfolio.errorop.com/>; change it there and the page follows.
 
 | What | Where |
 | --- | --- |

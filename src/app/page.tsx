@@ -7,7 +7,6 @@ import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { Hero } from "@/components/hero";
 import { Overview } from "@/components/overview";
-import { Projects } from "@/components/projects";
 import { ScrollTop } from "@/components/scroll-top";
 import { Separator } from "@/components/section";
 import { Skills } from "@/components/skills";
@@ -31,8 +30,6 @@ export default function Home() {
         <Experience />
         <Separator />
         <Education />
-        <Separator />
-        <Projects />
         <Separator />
         <Contact />
         <Separator />

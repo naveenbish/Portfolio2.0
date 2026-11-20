@@ -122,7 +122,7 @@ export function MobileNavigation({ entries }: { entries: Entry[] }) {
             >
               <span className={entry.group === "Link" ? "text-muted-foreground text-sm" : "text-sm"}>{entry.label}</span>
             </a>
-          )) : <p role="status" className="text-muted-foreground px-3 py-6 text-center text-sm">No sections found. Try “Projects”.</p>}
+          )) : <p role="status" className="text-muted-foreground px-3 py-6 text-center text-sm">No sections found. Try “Experience”.</p>}
         </nav>
       </dialog>
     </>

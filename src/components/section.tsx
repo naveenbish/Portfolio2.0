@@ -76,7 +76,7 @@ export function Section({
   );
 }
 
-/** Ringed 24px icon tile used by the Projects and Education rows. */
+/** Ringed 24px icon tile used by the Education rows. */
 export function IconTile({
   children,
   className,
@@ -109,7 +109,7 @@ export function MetaDivider() {
   return <div aria-hidden className="bg-border h-4 w-px shrink-0 self-center" />;
 }
 
-/** Rounded pill tag, as used under Experience, Education and Projects entries. */
+/** Rounded pill tag, as used under Experience and Education entries. */
 export function Tag({ children }: { children: ReactNode }) {
   return (
     <span className="text-muted-foreground inline-flex items-center rounded-full border bg-zinc-50 px-1.5 py-0.5 font-mono text-xs dark:bg-zinc-900">

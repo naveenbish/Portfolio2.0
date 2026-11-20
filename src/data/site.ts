@@ -35,17 +35,6 @@ export type Degree = {
   tags?: string[];
 };
 
-export type Project = {
-  title: string;
-  description: string;
-  tags: string[];
-  url: string;
-  icon: string;
-  /** Optional bullet list shown under the description. */
-  bullets?: string[];
-  image: { src: string; width: number; height: number };
-};
-
 export type SkillGroup = {
   group: string;
   experience: string;
@@ -63,12 +52,11 @@ export const site = {
   avatar: { src: "/images/profile.webp" },
   /** IANA time zone for the live clock in the overview. */
   timezone: "Asia/Kolkata",
-  resumeUrl: "https://portfolio.errorop.com/pdf/resume.pdf",
+  resumeUrl: "/pdf/resume.pdf",
   nav: [
     { label: "About", href: "#about" },
     { label: "Skills", href: "#skills" },
     { label: "Experience", href: "#experience" },
-    { label: "Projects", href: "#projects" },
     { label: "Contact", href: "#contact" },
   ],
   socials: [
@@ -173,26 +161,6 @@ export const site = {
     { institution: "IGNOU – New Delhi", degree: "Bachelor of Computer Application", start: "2019", end: "2023" },
     { institution: "NIIT – New Delhi", degree: "Diploma", field: "Software Engineering", start: "2019", end: "2022" },
   ] satisfies Degree[],
-  projects: [
-    {
-      title: "Synergetic",
-      description:
-        "Movie purchase platform with infinite scroll, real-time notifications, and responsive carousel.",
-      tags: ["Next.js", "React", "Axios"],
-      url: "https://www.synergetic.film/",
-      icon: "clapperboard",
-      image: { src: "/images/projects/synergetic.png", width: 1908, height: 933 },
-    },
-    {
-      title: "Scarenetwork.tv",
-      description:
-        "Web OTT platform with S3 video uploads and AWS MediaConvert transcoding to multiple formats.",
-      tags: ["Node.js", "Express", "AWS S3", "CloudFront", "MediaConvert"],
-      url: "https://www.scarenetwork.tv/",
-      icon: "tv",
-      image: { src: "/images/projects/scarenetwork.png", width: 1908, height: 933 },
-    },
-  ] satisfies Project[],
   footer: {
     year: 2026,
     stack: ["next@16.4.2", "react@19.3.0", "tailwindcss@4", "lucide-react@1"],

@@ -1,6 +1,5 @@
 import {
   Bot,
-  Clapperboard,
   Clock,
   Cloud,
   CodeXml,
@@ -12,7 +11,6 @@ import {
   MapPin,
   Pi,
   SquareTerminal,
-  Tv,
   Wind,
   Workflow,
   type LucideIcon,
@@ -46,8 +44,6 @@ const lucideByName: Record<string, LucideIcon> = {
   graduation: GraduationCap,
   globe: Globe,
   layers: Layers,
-  clapperboard: Clapperboard,
-  tv: Tv,
 };
 
 export function NamedIcon({
